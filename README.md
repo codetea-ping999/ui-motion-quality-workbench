@@ -38,3 +38,7 @@ python3 annex.py validate
 python3 annex.py plan --category review
 python3 annex.py plan --category system --system semi-comparison
 ```
+
+## Official design systems (six documentation references)
+
+[Selection rules and official links](docs/OFFICIAL_DESIGN_SYSTEMS.md): Apple HIG, Fluent 2, Ant Design, Material 3, Atlassian, and IBM Carbon. Select one primary reference per product; KomaTsumugi Studio retains Fluent 2. Separate platform behavior from visual theming, and use Anti-Slop for verification rather than style replacement. No new package, skill or UI implementation is included.

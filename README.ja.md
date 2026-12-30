@@ -38,3 +38,7 @@ python3 annex.py validate
 python3 annex.py plan --category review
 python3 annex.py plan --category system --system semi-comparison
 ```
+
+## 追加：公式デザインシステム6系統
+
+[公式リンクと選定ルール](docs/OFFICIAL_DESIGN_SYSTEMS.md#日本語)：Apple HIG、Fluent 2、Ant Design、Material 3、Atlassian、IBM Carbon。製品ごとに主軸1系統を選び、KomaTsumugi StudioはFluent 2のまま維持します。OS固有の操作と見た目のテーマを分離し、Anti-Slopはレビューの補助として利用。新規スキル・依存・UI実装は追加していません。
