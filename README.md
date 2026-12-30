@@ -28,3 +28,13 @@ python3 -m unittest discover -s tests -v
 ```
 
 An empty receipt exits status 1. A complete receipt means structurally filled fields only, never a passing product. Exit 2 indicates invalid data. MIT covers original workbench code and docs only. Each upstream retains its own terms.
+
+## Added: Anti-Slop and alternative system annex
+
+[Ten Anti-Slop references + separate Semi Design comparison](docs/ANTI_SLOP.md) · [Pinned annex evidence](anti_slop.lock.json). Original three-source catalog, CLI and receipt schema are unchanged. The annex recommends retaining a single existing design system and using targeted references only after review. Semi Design is an alternative, not an extra style layer. All references are metadata/source-review only; no upstream tools ran.
+
+```sh
+python3 annex.py validate
+python3 annex.py plan --category review
+python3 annex.py plan --category system --system semi-comparison
+```

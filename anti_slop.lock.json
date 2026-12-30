@@ -1,0 +1,298 @@
+{
+  "schema": 1,
+  "reviewed_at_utc": "2026-12-30T15:43:48+00:00",
+  "scope": "Ten design/anti-slop source references and Semi Design as a distinct alternative system. Fixed README, actual selected SKILL.md and license evidence inspected; no execution. Truncated URLs resolved to matching owner/project candidates; nextlevelbuild is unrelated, nextlevelbuilder is a separate role-matching candidate.",
+  "items": [
+    {
+      "id": "affectui",
+      "stage": "components",
+      "category": "components",
+      "repository": "flohoeller/affectui",
+      "url": "https://github.com/flohoeller/affectui",
+      "branch": "main",
+      "commit": "a4e167e722a339204e4df293816d6df5c47effdc",
+      "readme": "README.md",
+      "skill_paths": [
+        "skills/affectui/SKILL.md"
+      ],
+      "inspected_paths": [
+        "skills/affectui/SKILL.md",
+        "LICENSE"
+      ],
+      "github_license": "MIT",
+      "license": "MIT",
+      "license_evidence": "LICENSE",
+      "summary_en": "Agent-facing React widgets and views; use only when compatible with existing system.",
+      "summary_ja": "エージェントの操作・承認・実行状態などのReact部品候補。",
+      "review_en": "React 19 according to README. Free repo and separate Pro catalogue; remote MCP/registry install is separate. Preserve existing component API and tokens.",
+      "review_ja": "READMEではReact 19。公開リポジトリと別のPro領域、外部MCP/部品導入は別確認。現行コンポーネントとトークンを維持。",
+      "verification": "metadata-pinned-source-review-only",
+      "archived": false
+    },
+    {
+      "id": "design-anti-slop",
+      "stage": "layout",
+      "category": "layout",
+      "repository": "prathameshagrawal/design-anti-slop",
+      "url": "https://github.com/prathameshagrawal/design-anti-slop",
+      "branch": "main",
+      "commit": "5937afd3cd2fd271d0655bf166c1e115dc817f4c",
+      "readme": "README.md",
+      "skill_paths": [
+        "skills/design-anti-slop/SKILL.md"
+      ],
+      "inspected_paths": [
+        "skills/design-anti-slop/SKILL.md"
+      ],
+      "github_license": null,
+      "license": "MIT claimed in README; independent license file absent",
+      "license_evidence": "README.md",
+      "summary_en": "Brief-driven hierarchy and visual/structural review.",
+      "summary_ja": "目的・情報階層・レイアウト事前設計とレビュー。",
+      "review_en": "README labels MIT, but GitHub license detection is null and complete pinned tree has no standalone LICENSE. Confirm terms before reuse; reference only.",
+      "review_ja": "READMEはMIT表記だがGitHub検出null、固定ツリーに独立LICENSEなし。条件確認まで参照のみ。",
+      "verification": "metadata-pinned-source-review-only",
+      "archived": false
+    },
+    {
+      "id": "impeccable",
+      "stage": "self-review",
+      "category": "review",
+      "repository": "pbakaus/impeccable",
+      "url": "https://github.com/pbakaus/impeccable",
+      "branch": "main",
+      "commit": "98b3a9d307d5e2477bac5fba66b557c8728bf3ad",
+      "readme": "README.md",
+      "skill_paths": [
+        ".agents/skills/impeccable/SKILL.md"
+      ],
+      "inspected_paths": [
+        ".agents/skills/impeccable/SKILL.md",
+        "LICENSE"
+      ],
+      "github_license": "Apache-2.0",
+      "license": "Apache-2.0",
+      "license_evidence": "LICENSE",
+      "summary_en": "Critique and technical audit before accepting changes.",
+      "summary_ja": "既存UIの批評・アクセシビリティ・レスポンシブ等の監査候補。",
+      "review_en": "Installation/hooks/binary download, live-edit and telemetry settings need separate review; source checks do not prove rendered behavior.",
+      "review_ja": "インストール・フック・バイナリ取得・live編集・テレメトリーは別確認。ソース診断だけで表示品質を保証しない。",
+      "verification": "metadata-pinned-source-review-only",
+      "archived": false
+    },
+    {
+      "id": "ui-ux-pro-max",
+      "stage": "ux-rules",
+      "category": "layout",
+      "repository": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "branch": "main",
+      "commit": "c5bf3c9af7498dd38ffc0cf74b3c244208d42ea6",
+      "readme": "README.md",
+      "skill_paths": [
+        ".claude/skills/ui-ux-pro-max/SKILL.md"
+      ],
+      "inspected_paths": [
+        ".claude/skills/ui-ux-pro-max/SKILL.md",
+        "LICENSE"
+      ],
+      "github_license": "MIT",
+      "license": "MIT",
+      "license_evidence": "LICENSE",
+      "summary_en": "Structured UX, accessibility and design-system research.",
+      "summary_ja": "UXルール・アクセシビリティ・設計システム比較。",
+      "review_en": "Original nextlevelbuild profile is unrelated and has zero public repos at check; nextlevelbuilder is separate publisher. Python 3.x search; basic/premium differ. Adopt one existing system first.",
+      "review_ja": "元のnextlevelbuildは別主体かつ確認時公開repoなし。nextlevelbuilderを別候補として特定。Python 3.x検索、Basic/Premiumの区別。既存ルール優先。",
+      "verification": "metadata-pinned-source-review-only",
+      "archived": false
+    },
+    {
+      "id": "taste",
+      "stage": "landing-page",
+      "category": "creative",
+      "repository": "Leonxlnx/taste-skill",
+      "url": "https://github.com/Leonxlnx/taste-skill",
+      "branch": "main",
+      "commit": "033b4aa63209158a6a8dd90c8a20bc2e782efbca",
+      "readme": "README.md",
+      "skill_paths": [
+        "skills/taste-skill/SKILL.md"
+      ],
+      "inspected_paths": [
+        "skills/taste-skill/SKILL.md",
+        "LICENSE"
+      ],
+      "github_license": "MIT",
+      "license": "MIT",
+      "license_evidence": "LICENSE",
+      "summary_en": "Brief-specific visual direction and responsive browser review for landing pages.",
+      "summary_ja": "LP向けのアートディレクションとブラウザレビュー。",
+      "review_en": "Reference/media rights, browser/hooks and optional providers must be reviewed. Do not copy a reference or alter existing app structure without approval.",
+      "review_ja": "参照画像の権利、ブラウザ/フック・任意外部提供元を確認。既存画面の無断置換なし。",
+      "verification": "metadata-pinned-source-review-only",
+      "archived": false
+    },
+    {
+      "id": "no-slop-ui",
+      "stage": "dashboard",
+      "category": "review",
+      "repository": "LeoStehlik/no-slop-ui",
+      "url": "https://github.com/LeoStehlik/no-slop-ui",
+      "branch": "master",
+      "commit": "50a6a729f009597b3d1b992af475c455bec777ba",
+      "readme": "README.md",
+      "skill_paths": [
+        "SKILL.md"
+      ],
+      "inspected_paths": [
+        "SKILL.md",
+        "LICENSE"
+      ],
+      "github_license": "MIT",
+      "license": "MIT",
+      "license_evidence": "LICENSE",
+      "summary_en": "Clear actions, tables, forms and real screen auditing.",
+      "summary_ja": "ダッシュボードの操作導線・表・フォーム・状態のレビュー。",
+      "review_en": "Check dense/empty/error/long-label states on an actual device; do not assume rule scores mean usability.",
+      "review_ja": "高密度・空・エラー・長いラベルを実機確認。スコアをそのままユーザビリティと見なさない。",
+      "verification": "metadata-pinned-source-review-only",
+      "archived": false
+    },
+    {
+      "id": "frontend-design",
+      "stage": "official-skill",
+      "category": "creative",
+      "repository": "anthropics/skills",
+      "url": "https://github.com/anthropics/skills",
+      "branch": "main",
+      "commit": "719bc4d770751e89b8937629f83a2f87bcdef070",
+      "readme": "README.md",
+      "skill_paths": [
+        "skills/frontend-design/SKILL.md"
+      ],
+      "inspected_paths": [
+        "skills/frontend-design/SKILL.md",
+        "skills/frontend-design/LICENSE.txt"
+      ],
+      "github_license": null,
+      "license": "Apache-2.0 (frontend-design skill)",
+      "license_evidence": "skills/frontend-design/LICENSE.txt",
+      "summary_en": "Anthropic-maintained frontend-design skill as a visual craft reference.",
+      "summary_ja": "Anthropic公式frontend-designスキル（視覚設計参照）。",
+      "review_en": "License checked at the specific skill; repository has per-skill terms. Respect project policy and test locally rather than assume official implies compatible.",
+      "review_ja": "該当スキル個別LICENSE確認。公式でも既存規約と互換性を別検証。",
+      "verification": "metadata-pinned-source-review-only",
+      "archived": false
+    },
+    {
+      "id": "no-slop-design",
+      "stage": "moodboard",
+      "category": "creative",
+      "repository": "agshinrajabov/no-slop-design",
+      "url": "https://github.com/agshinrajabov/no-slop-design",
+      "branch": "main",
+      "commit": "ae2ecc20970ff982a7f2cc7b145d859e1df9ef21",
+      "readme": "README.md",
+      "skill_paths": [
+        "SKILL.md"
+      ],
+      "inspected_paths": [
+        "SKILL.md",
+        "LICENSE"
+      ],
+      "github_license": "MIT",
+      "license": "MIT",
+      "license_evidence": "LICENSE",
+      "summary_en": "Market-aware references, moodboard and token-based direction.",
+      "summary_ja": "市場・言語・ムードボードによる方向決定とトークン設計。",
+      "review_en": "External research/images and local browser need review; rights and project-specific system take priority.",
+      "review_ja": "外部調査・画像・ブラウザの権限と権利を確認。既存デザインシステム優先。",
+      "verification": "metadata-pinned-source-review-only",
+      "archived": false
+    },
+    {
+      "id": "hallmark",
+      "stage": "brand-page",
+      "category": "creative",
+      "repository": "Nutlope/hallmark",
+      "url": "https://github.com/Nutlope/hallmark",
+      "branch": "main",
+      "commit": "04977e15f3dfd6ee4b74c887dac3eb52665d6c92",
+      "readme": "README.md",
+      "skill_paths": [
+        "skills/hallmark/SKILL.md"
+      ],
+      "inspected_paths": [
+        "skills/hallmark/SKILL.md",
+        "skills/hallmark/LICENSE",
+        "LICENSE"
+      ],
+      "github_license": "MIT",
+      "license": "MIT",
+      "license_evidence": "skills/hallmark/LICENSE",
+      "summary_en": "Brand-site/marketing-page visual direction and review.",
+      "summary_ja": "ブランド・マーケティングページの方向性と実画面レビュー。",
+      "review_en": "Node >=18 and optional Puppeteer/Chrome per README; third-party reference/photo rights and credits separate; avoid wholesale restyling.",
+      "review_ja": "READMEではNode 18以上、任意Puppeteer/Chrome。写真や参照素材は個別条件・クレジット。既存全体の無断刷新なし。",
+      "verification": "metadata-pinned-source-review-only",
+      "archived": false
+    },
+    {
+      "id": "emil",
+      "stage": "motion-polish",
+      "category": "motion",
+      "repository": "emilkowalski/skills",
+      "url": "https://github.com/emilkowalski/skills",
+      "branch": "main",
+      "commit": "3ee2f065beba5b627beba0217d79d17b9c2a8423",
+      "readme": "README.md",
+      "skill_paths": [
+        "skills/emil-design-eng/SKILL.md",
+        "skills/improve-animations/SKILL.md"
+      ],
+      "inspected_paths": [
+        "skills/emil-design-eng/SKILL.md",
+        "skills/improve-animations/SKILL.md",
+        "LICENSE"
+      ],
+      "github_license": "MIT",
+      "license": "MIT",
+      "license_evidence": "LICENSE",
+      "summary_en": "Motion intent, interruptible transitions, feedback and targeted animation audit.",
+      "summary_ja": "動作の意図、割込み可能な遷移、フィードバック、アニメレビュー。",
+      "review_en": "Inspect actual browser/native motion and reduced-motion. Expertise guidance is not a measured performance claim.",
+      "review_ja": "実ブラウザ/ネイティブで動作とreduced-motionを実測。スキル助言だけで性能合格とはしない。",
+      "verification": "metadata-pinned-source-review-only",
+      "archived": false
+    },
+    {
+      "id": "semi-design",
+      "stage": "alternative-design-system",
+      "category": "system",
+      "repository": "DouyinFE/semi-design",
+      "url": "https://github.com/DouyinFE/semi-design",
+      "branch": "main",
+      "commit": "e87b11535de2bd3b91d671456c322e1739e23e5f",
+      "readme": "README.md",
+      "skill_paths": [
+        "ecosystem/semi-ui-skills/SKILL.md"
+      ],
+      "inspected_paths": [
+        "ecosystem/semi-ui-skills/SKILL.md",
+        "ecosystem/semi-mcp/README.md",
+        "ecosystem/semi-mcp/package.json",
+        "packages/semi-ui/package.json",
+        "LICENSE"
+      ],
+      "github_license": "NOASSERTION",
+      "license": "MIT (root LICENSE and package manifests); GitHub NOASSERTION",
+      "license_evidence": "LICENSE",
+      "summary_en": "Separate React component library/design system comparison; MCP documentation/code queries and skill exist upstream.",
+      "summary_ja": "別系統のReactコンポーネント・デザインシステム比較。MCP文書/コード参照・スキルあり。",
+      "review_en": "Pinned package @douyinfe/semi-ui 2.106.0: React/ReactDOM >=16 peer dependencies; @douyinfe/semi-mcp 1.0.22 Node >=18; MCP SDK, axios, parsers. README claims Figma workflow; actual conversion, component counts and integration unverified. Do not mix with Fluent 2.",
+      "review_ja": "固定package semi-ui 2.106.0、React/ReactDOM >=16 peer。semi-mcp 1.0.22、Node>=18、MCP SDK/axios/parser等。Figma連携はREADME説明、変換実績・件数・互換性未検証。Fluent2併用しない。",
+      "verification": "metadata-pinned-source-review-only",
+      "archived": false
+    }
+  ]
+}

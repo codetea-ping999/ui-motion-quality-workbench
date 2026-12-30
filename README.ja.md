@@ -28,3 +28,13 @@ python3 -m unittest discover -s tests -v
 ```
 
 `check`は記入項目だけを確認します。画面・アクセシビリティ・性能・証跡ファイルの実測結果は検証しません。ブラウザや実アプリは起動しないため、製品の合格判定には使えません。空欄や不合格はexit 1、不正な書式はexit 2。MITはこの独自キットだけに適用します。
+
+## 追加：Anti-Slop 10件と別系統デザインシステム
+
+[10件の追加参照＋別枠Semi Design比較](docs/ANTI_SLOP.md) · [固定参照情報](anti_slop.lock.json)。元の3件・CLI・証跡フォーマットはそのままです。既存の単一デザインシステムを維持し、必要な参照だけ選択。Semi Designは別系統の比較候補であり混ぜません。上流実稼働、Figma変換、MCP接続、実画面の検証はしていません。
+
+```sh
+python3 annex.py validate
+python3 annex.py plan --category review
+python3 annex.py plan --category system --system semi-comparison
+```
