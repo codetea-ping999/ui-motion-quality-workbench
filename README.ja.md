@@ -1,0 +1,30 @@
+# UI Motion Quality Workbench
+
+**デザインルール × 動くUI × 実画面での合格根拠**
+
+[English](README.md) · [参照3件・固定SHA](docs/CATALOG.md) · [実画面QA](docs/QA.md) · [安全性](docs/SECURITY.md)
+
+UI Skills（スキル探索/デザイン支援）、LottieFiles Motion Design Skill（動きの意図）、Claude Code Game Studios（brief→実ビルド→検証→引渡し）の3件を独立した技術参照として集約。上流のスキル・コード・素材は複製せず、実行もしません。既存アプリのデザインシステムや制作操作を維持し、実画面の確認なしに「完成」としないためのワークベンチです。
+
+```mermaid
+flowchart LR
+ A[現行画面を保存] --> B[デザインルール]
+ B --> C[動作・演出の意図]
+ C --> D[実画面の証跡]
+ D --> E[操作・アクセシビリティ]
+ E --> F[実機リリースゲート]
+ F --> G[人の採否判断]
+```
+
+標準ライブラリだけで動くPython 3.11以上の読み取り専用CLIで、レビューの計画・未記入チェックシート・証跡項目の記入漏れを検査できます。
+
+```sh
+python3 workbench.py validate
+python3 workbench.py sources
+python3 workbench.py plan --profile full-review
+python3 workbench.py template --profile full-review > receipt.json
+python3 workbench.py check receipt.json
+python3 -m unittest discover -s tests -v
+```
+
+`check`は記入項目だけを確認します。画面・アクセシビリティ・性能・証跡ファイルの実測結果は検証しません。ブラウザや実アプリは起動しないため、製品の合格判定には使えません。空欄や不合格はexit 1、不正な書式はexit 2。MITはこの独自キットだけに適用します。

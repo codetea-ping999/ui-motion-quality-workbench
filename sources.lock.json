@@ -1,0 +1,87 @@
+{
+  "schema": 1,
+  "reviewed_at_utc": "2026-12-30T15:26:43+00:00",
+  "items": [
+    {
+      "repo": "ibelick/ui-skills",
+      "url": "https://github.com/ibelick/ui-skills",
+      "branch": "main",
+      "commit": "57ab9d0af39e4bc22bd46aae34e085b3a99cc15c",
+      "readme": "README.md",
+      "license": "MIT",
+      "archived": false,
+      "release": {
+        "tag": "v0.2.3",
+        "url": "https://github.com/ibelick/ui-skills/releases/tag/v0.2.3",
+        "commit": "4d766c65fc3c63c611ecbc375882231152dea8c4",
+        "published_at": "2026-06-22T09:45:55Z",
+        "prerelease": false
+      },
+      "id": "ui",
+      "summary_en": "UI engineering skill registry and playbook; Ibelick skills live in separately linked ibelick/skills.",
+      "summary_ja": "UIデザインエンジニア向けスキルレジストリ。作者本人のスキルは別ibelick/skills。",
+      "runtime_en": "Reviewed main package.json Node >=22.19.0, CLI/network registry and MCP endpoint; stable v0.2.3 predates main 0.2.4.",
+      "runtime_ja": "現行mainはNode 22.19以上。CLI/外部registry/MCP。安定v0.2.3は確認したmain 0.2.4より古い。",
+      "review_en": "Registry is not one design system. Review exact skill publisher, license, scripts and permissions; no auto-fetch.",
+      "review_ja": "単一デザインシステムではない。配布元・権利・スクリプト・権限の個別確認。自動取得しない。",
+      "supplementary_sources": [
+        "package.json",
+        "DESIGN.md"
+      ],
+      "verification": "metadata-source-review-only"
+    },
+    {
+      "repo": "LottieFiles/motion-design-skill",
+      "url": "https://github.com/LottieFiles/motion-design-skill",
+      "branch": "main",
+      "commit": "d77a9fc8cb371cab1ba5420df5bfd232cd14c9bb",
+      "readme": "README.md",
+      "license": "MIT",
+      "archived": false,
+      "release": null,
+      "id": "motion",
+      "summary_en": "Implementation-independent motion design: intent, timing, easing, choreography and accessibility guidance.",
+      "summary_ja": "実装方式非依存のモーション設計。意図・タイミング・イージング・演出順序・アクセシビリティ。",
+      "runtime_en": "README describes skill installer for agent harnesses. No latest stable GitHub Release. Rendered media requires separate Creator MCP per README.",
+      "runtime_ja": "READMEはスキル導入を案内。GitHub安定Releaseなし。メディア出力は別Creator MCPが必要。",
+      "review_en": "External Creator MCP is optional; accounts/network/credit costs require review. Reduced-motion behavior needs real browser tests.",
+      "review_ja": "Creator MCPは任意、アカウント/通信/費用を確認。reduced-motionは実ブラウザで検査。",
+      "supplementary_sources": [
+        "skills/motion-design/SKILL.md",
+        "skills/motion-design/director/context-adaptation.md"
+      ],
+      "verification": "metadata-source-review-only"
+    },
+    {
+      "repo": "Donchitos/Claude-Code-Game-Studios",
+      "url": "https://github.com/Donchitos/Claude-Code-Game-Studios",
+      "branch": "main",
+      "commit": "abc0de79d6ceb0b5d7aa693945849b3937afbe6a",
+      "readme": "README.md",
+      "license": "MIT",
+      "archived": false,
+      "release": {
+        "tag": "v1.3.0",
+        "url": "https://github.com/Donchitos/Claude-Code-Game-Studios/releases/tag/v1.3.0",
+        "commit": "abc0de79d6ceb0b5d7aa693945849b3937afbe6a",
+        "published_at": "2026-11-09T15:24:15Z",
+        "prerelease": false
+      },
+      "id": "studio",
+      "summary_en": "Game prototyping workflow and multi-role template: brief, build, scripted browser checks and handover.",
+      "summary_ja": "ゲーム試作のbrief・ビルド・実ブラウザ検査・引渡しを分けるテンプレート。",
+      "runtime_en": "Claude Code, Python 3, Bash; Node.js and jq recommended. Windows requires Bash for hooks. v1.3.0 matches reviewed main.",
+      "runtime_ja": "Claude Code、Python 3、Bash。Node.js、jq推奨。WindowsのhookにはBash必要。v1.3.0は確認mainと一致。",
+      "review_en": "Hooks run on session/read/write/commit/push and affect permissions. Do not copy settings into an existing project. Upstream game/engine claims are not app proof.",
+      "review_ja": "セッション/読み書き/commit/push hookと権限に注意。既存設定へ複写しない。上流ゲーム実績は本アプリ動作証明ではない。",
+      "supplementary_sources": [],
+      "verification": "metadata-source-review-only"
+    }
+  ],
+  "related_source": {
+    "repo": "ibelick/skills",
+    "commit": "301548b627b2415413756e85203f1cd1d47b77b4",
+    "license": "MIT",
+    "reason": "ui-skills README links to separate skills repository; metadata and directory names only."
+  }
+}
