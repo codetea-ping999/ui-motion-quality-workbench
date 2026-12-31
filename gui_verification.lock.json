@@ -1,0 +1,51 @@
+{
+  "schema": 1,
+  "reviewed_at": "2026-12-31",
+  "scope": "documentation-only; no upstream execution or integration",
+  "items": [
+    {
+      "id": "design-token-enforcement",
+      "priority": 1,
+      "stage": "static-design-rules",
+      "repo": "AndyOGo/stylelint-declaration-strict-value",
+      "commit": "38f04fe6932f2dd567ab29e6512352bc4b1b4674",
+      "license": "MIT",
+      "source": [
+        "README.md",
+        "package.json",
+        "LICENSE"
+      ],
+      "requirements": "Node >=20.19; Stylelint 16–18 at reviewed source",
+      "verification": "source-reviewed; runtime not tested"
+    },
+    {
+      "id": "responsive-visual-qa",
+      "priority": 2,
+      "stage": "rendered-layout-review",
+      "repo": "responsively-org/responsively-app",
+      "commit": "d83165a9dba8228100fa76f0870ebcdce34a866f",
+      "license": "AGPL-3.0",
+      "source": [
+        "README.md",
+        "LICENSE"
+      ],
+      "requirements": "Separate Electron app; local MCP optional; macOS/Windows/Linux",
+      "verification": "source-reviewed; runtime not tested"
+    },
+    {
+      "id": "accessibility-review",
+      "priority": 3,
+      "stage": "accessibility-and-keyboard",
+      "repo": "IBMa/equal-access",
+      "commit": "0e8104c8ebdbfd7f909c2b7966bbfdeb292d2bfd",
+      "license": "Apache-2.0",
+      "source": [
+        "README.md",
+        "accessibility-checker/README.md",
+        "LICENSE"
+      ],
+      "requirements": "Node 22 in source setup; browser/Playwright/Selenium; rule engine and rule server may need explicit local setup",
+      "verification": "source-reviewed; runtime not tested"
+    }
+  ]
+}
