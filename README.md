@@ -2,7 +2,7 @@
 
 **Design discipline, purposeful motion, and evidence-led release gates.**
 
-[日本語](README.ja.md) · [Source catalog](docs/CATALOG.md) · [QA workflow](docs/QA.md) · [Security](docs/SECURITY.md)
+[日本語](README.ja.md) · [Source catalog](docs/CATALOG.md) · [QA workflow](docs/QA.md) · [Security](docs/SECURITY.md) · [Design reference review](docs/DESIGN_REFERENCE_REVIEW.md)
 
 Three reviewed upstream repositories are organized as independent references: UI Skills for discovery and design engineering, LottieFiles Motion Design Skill for motion intent, and Claude Code Game Studios for brief-to-build evidence. Their reviewed commits are locked. No upstream code, skill content, artwork or animation is copied, installed or executed.
 
