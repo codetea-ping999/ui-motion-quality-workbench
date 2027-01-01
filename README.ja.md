@@ -2,7 +2,7 @@
 
 **デザインルール × 動くUI × 実画面での合格根拠**
 
-[English](README.md) · [参照3件・固定SHA](docs/CATALOG.md) · [実画面QA](docs/QA.md) · [安全性](docs/SECURITY.md)
+[English](README.md) · [参照3件・固定SHA](docs/CATALOG.md) · [実画面QA](docs/QA.md) · [安全性](docs/SECURITY.md) · [デザインスキル10件照合](docs/DESIGN_REFERENCE_REVIEW.md)
 
 UI Skills（スキル探索/デザイン支援）、LottieFiles Motion Design Skill（動きの意図）、Claude Code Game Studios（brief→実ビルド→検証→引渡し）の3件を独立した技術参照として集約。上流のスキル・コード・素材は複製せず、実行もしません。既存アプリのデザインシステムや制作操作を維持し、実画面の確認なしに「完成」としないためのワークベンチです。
 
